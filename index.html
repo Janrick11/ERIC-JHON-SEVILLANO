@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Janrick Sevillano Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #4e73df, #1cc88a);
+    color: #333;
+}
+
+/* NAVIGATION */
+nav {
+    background: rgba(0,0,0,0.7);
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #1cc88a;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 40px 20px;
+    color: white;
+}
+
+header img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;  /* square style with slight corners */
+    border: 3px solid white;
+    margin-bottom: 15px;
+}
+
+/* SECTIONS */
+.section {
+    background: white;
+    margin: 20px auto;
+    padding: 25px;
+    width: 85%;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.section:hover {
+    transform: translateY(-5px);
+}
+
+h2 {
+    margin-bottom: 10px;
+    color: #4e73df;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    color: white;
+    margin-top: 20px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 600px) {
+    header img {
+        width: 120px;
+        height: 120px;
+    }
+    .section {
+        width: 95%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav>
+    <a href="#objective">Objective</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- Header / Profile -->
+<header>
+    <img src="logo.jpg" alt="Profile Picture">
+    <h1>Janrick Sevillano</h1>
+    <p>BS Information Technology - 3rd Year</p>
+</header>
+
+<!-- Career Objective -->
+<div class="section" id="objective">
+    <h2>🎯 Career Objective</h2>
+    <p>
+        To become a skilled IT professional capable of developing innovative
+        solutions and contributing to the success of an organization.
+    </p>
+</div>
+
+<!-- Skills -->
+<div class="section" id="skills">
+    <h2>🛠 Skills</h2>
+    <ul>
+        <li>HTML & CSS</li>
+         <li>python</li>
+    </ul>
+</div>
+
+<!-- Projects -->
+<div class="section" id="projects">
+    <h2>📂 Projects</h2>
+    <ul>
+        <li>SeaFoods Ordering System</li>
+    </ul>
+</div>
+
+<!-- Contact -->
+<div class="section" id="contact">
+    <h2>📞 Contact Information</h2>
+    <p>Email: sevillanojohn28@email.com</p>
+    <p>Phone: 09638524062</p>
+</div>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Janrick Sevillano | My Portfolio</p>
+</footer>
+
+</body>
+</html>
